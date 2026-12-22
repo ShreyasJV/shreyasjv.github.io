@@ -286,12 +286,6 @@ a:hover {
   margin-bottom: 6px;
 }
 
-.logo_blackhole2-icon {
-    width: 50px;
-    height: 50px;
-    object-fit: contain;
-}
-
 /* Theme toggle animation */
 #theme-toggle i {
   transition: transform 0.3s ease, opacity 0.2s ease;
@@ -299,4 +293,20 @@ a:hover {
 
 #theme-toggle:hover i {
   transform: rotate(20deg);
+}
+
+#personal .logo_blackhole2-link {
+    display: inline-flex;
+    align-items: center;
+    vertical-align: middle;
+}
+
+#personal .logo_blackhole2-icon {
+    width: 28px;
+    height: 28px;
+    object-fit: contain;
+}
+
+.fun-link {
+    text-align: center;
 }
